@@ -1,9 +1,9 @@
 # **Music player, equalizer and visualizer**
 
-This is a project for my bachelor's thesis. It's a music player for many popular audio files with a standard equalizer that also visualizes music as it's playing. There are currently 7 visualizations to choose from. The app currently supports two languages - English and Slovak.
+This is a project for my bachelor's thesis. It's a music player for many popular audio files with a standard equalizer that also visualizes music as it's playing. There are currently 14 visualizations to choose from. The app currently supports two languages - English and Slovak.
 
 ## **Requirements:**
-Python 3.13.12
+Python 3.15t
 
 FFmpeg 8.0.1 or newer
 
