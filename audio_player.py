@@ -1,7 +1,7 @@
-import threading
+lazy import threading
 from pedalboard import Pedalboard
 import sounddevice as sd
-import numpy as np
+lazy import numpy as np
 from time import monotonic, sleep
 
 class AudioPlayer():

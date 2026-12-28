@@ -1,13 +1,13 @@
 from __future__ import annotations
 
-import os
-import threading
-import time
-import traceback
-from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
-from io import BytesIO
-from typing import TYPE_CHECKING, Callable
+lazy import os
+lazy import threading
+lazy import time
+lazy import traceback
+lazy from concurrent.futures import ThreadPoolExecutor
+lazy from dataclasses import dataclass
+lazy from io import BytesIO
+lazy from typing import TYPE_CHECKING, Callable
 
 import easygui
 import pygame as pg

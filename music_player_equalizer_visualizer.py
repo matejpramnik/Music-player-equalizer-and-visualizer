@@ -1,13 +1,13 @@
-import os
-import numpy as np
-import subprocess
-import wave
+lazy import os
+lazy import numpy as np
+lazy import subprocess
+lazy import wave
 
-from io import BytesIO
-from multiprocessing import Process, Queue, freeze_support
-from enum import Enum
-from collections import deque
-from concurrent.futures import ProcessPoolExecutor
+lazy from io import BytesIO
+lazy from multiprocessing import Process, Queue, freeze_support
+lazy from enum import Enum
+lazy from collections import deque
+lazy from concurrent.futures import ProcessPoolExecutor
 
 
 # visualization FFT configuration
@@ -1314,7 +1314,7 @@ if __name__ == "__main__":
     import pygame as pg
     import pygame_gui
     import random
-    import ctypes
+    lazy import ctypes
     import json
     from pycaw.pycaw import AudioUtilities
     from pedalboard import Pedalboard, PeakFilter, Limiter, Gain
